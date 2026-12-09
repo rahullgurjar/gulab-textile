@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+cloudflared.exe
+dev-server.log
+.env.local
+.env*.local
+*.log
+
